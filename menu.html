@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Coven</title>
+  <meta name="claude:search" content="A multi-page website for Coven Coffee, a specialty coffee shop and library in Ahmedabad. Visitors explore the full drinks menu with search and filters, draw a drink from a tarot-style oracle, meet the founder and send an enquiry. Dark, witchy, moonlit design with espresso browns, silver accents, moon and stars. A café or coffee shop website.">
+  <meta name="description" content="Coven – specialty coffee and a little library in Ahmedabad. House creations, slow bar pourovers, matcha, hojicha, fresh bakes and a cosy shelf of books.">
+  <meta name="theme-color" content="#0f0a08">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preload" href="fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/yellowtail-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="candle" aria-hidden="true"></div><div class="cursor"></div><div class="cursor-dot"></div>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="brand" aria-label="Coven home">
+          <img src="images/logo.png" alt="Coven logo" onerror="this.remove()"><span class="word">Coven</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Visit</a></li>
+          <li><a class="btn btn-ink btn-sm" href="menu.html">View the menu <span class="arr">→</span></a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="menu-hero">
+      <canvas class="stars" aria-hidden="true"></canvas><div class="moon" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow reveal">Brewed fresh, every day</span>
+        <h1 class="split">The <span class="script">Menu</span></h1>
+        <p class="reveal" style="--d:.4s">✦ marks a house signature · Prices in ₹, taxes not included</p>
+      </div>
+    </section>
+
+    <div class="menu-tools" id="menu-tools">
+      <div class="container">
+        <div class="tools-row"><div class="tabs" id="menu-tabs" role="tablist"></div></div>
+        <div class="tools-row" style="margin-top:.8rem">
+          <div class="search"><input id="menu-search" type="search" placeholder="Search: pandan, matcha, cookie…" aria-label="Search the menu"></div>
+          <div class="toggles">
+            <div class="seg" id="temp-seg"><button class="on" data-t="all">All</button><button data-t="hot">Hot</button><button data-t="iced">Iced</button></div>
+            <button class="sig-toggle" id="sig-toggle">✦ Signatures</button>
+            <span id="menu-count"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-body">
+      <div class="container">
+        <div id="menu-body"></div>
+        <p class="menu-note">Swap to <b>oat, almond or macadamia milk</b> for ₹130 · Taxes not included<br>Not sure what to order? <b>Ask Natasha</b>, or try our <a href="index.html#finder" style="text-decoration:underline">drink finder</a>.</p>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <h2>Your next favourite drink is <span class="script">waiting</span>.</h2>
+        <div class="hero-actions"><a href="menu.html" class="btn btn-red">See the menu <span class="arr">→</span></a><a href="contact.html" class="btn">Plan your visit</a></div>
+      </div>
+      <div class="footer-grid">
+        <div><h4>Coven</h4><p>A beverage-first specialty coffee shop and library, founded by Natasha Shukla in July 2026, in <span data-cafe="area"></span>.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">Our Story</a></li><li><a href="menu.html">Menu</a></li><li><a href="contact.html">Visit &amp; Book</a></li></ul></div>
+        <div><h4>Visit</h4><ul><li><a data-link="maps">Get directions</a></li><li><a href="contact.html#enquiry">Send an enquiry</a></li><li><a href="index.html#library">The library</a></li></ul></div>
+        <div><h4>Say hi</h4><ul><li><a data-link="insta" data-insta-handle></a></li><li><a data-link="call" data-cafe="phone"></a></li><li><a data-link="email" data-cafe="email"></a></li></ul></div>
+      </div>
+      <div class="footer-big" aria-hidden="true">Coven</div>
+      <div class="copyright"><span>© <span id="year"></span> Coven, Ahmedabad</span><span>Website made as a student project, with the owner's permission.</span></div>
+    </div>
+  </footer>
+  <nav class="action-bar" aria-label="Quick actions"><a data-link="call">Call</a><a data-link="maps">Directions</a><a href="menu.html">Menu</a></nav>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coven | Specialty Coffee & Library</title>
+  <meta name="claude:search" content="A multi-page website for Coven Coffee, a specialty coffee shop and library in Ahmedabad. Visitors explore the full drinks menu with search and filters, draw a drink from a tarot-style oracle, meet the founder and send an enquiry. Dark, witchy, moonlit design with espresso browns, silver accents, moon and stars. A café or coffee shop website.">
+  <meta name="description" content="Coven – specialty coffee and a little library in Ahmedabad. House creations, slow bar pourovers, matcha, hojicha, fresh bakes and a cosy shelf of books.">
+  <meta name="theme-color" content="#0f0a08">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preload" href="fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/yellowtail-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><div class="loader-moon"></div><div class="loader-word">Coven</div><div class="loader-sub">Brewed by moonlight</div></div>
+  <div class="candle" aria-hidden="true"></div><div class="cursor"></div><div class="cursor-dot"></div>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="brand" aria-label="Coven home">
+          <img src="images/logo.png" alt="Coven logo" onerror="this.remove()"><span class="word">Coven</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Visit</a></li>
+          <li><a class="btn btn-ink btn-sm" href="menu.html">View the menu <span class="arr">→</span></a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <canvas class="stars" aria-hidden="true"></canvas><div class="moon" data-depth="-14" aria-hidden="true"></div><div class="blob b1" data-depth="-30"></div><div class="blob b2" data-depth="40"></div><div class="blob b3" data-depth="-20"></div>
+      <div class="hero-word" aria-hidden="true">Coven</div>
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-meta reveal">
+            <span class="pill open-status"></span>
+            <span class="pill" id="rating-badge"></span>
+            <span class="pill">☾ Specialty coffee &amp; library</span>
+          </div>
+          <h1 class="split">Specialty coffee, brewed with a little <span class="script">magic.</span></h1>
+          <p class="lead reveal" style="--d:.35s">A beverage-first space for people who are almost paranormally obsessed with coffee. Banana bread lattes, Indian single-origin pourovers, matcha, hojicha, and a real library of books to borrow.</p>
+          <div class="hero-actions reveal" style="--d:.5s">
+            <a href="menu.html" class="btn btn-ink">Explore the menu <span class="arr">→</span></a>
+            <a href="#finder" class="btn btn-glass">Find my drink</a>
+          </div>
+          <div class="hero-foot reveal" style="--d:.65s">
+            <div><b data-menu-count></b><span>Menu items</span></div>
+            <div><b>8</b><span>Ways to drink</span></div>
+            <div><b>1</b><span>Little library</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" style="--d:.3s">
+          <svg class="cup-svg" viewBox="0 0 400 400" data-depth="18" aria-hidden="true">
+            <defs>
+              <linearGradient id="cupG" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#fffaf1"/><stop offset="1" stop-color="#e9dfd0"/></linearGradient>
+              <linearGradient id="sauG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fffcf6"/><stop offset="1" stop-color="#e5dcf7"/></linearGradient>
+              <radialGradient id="cofG" cx=".45" cy=".4"><stop offset="0" stop-color="#b07a52"/><stop offset=".7" stop-color="#7a4b30"/><stop offset="1" stop-color="#5a3423"/></radialGradient>
+            </defs>
+            <g class="steam" fill="none" stroke="#fffcf6" stroke-width="7" stroke-linecap="round" opacity=".9">
+              <path d="M170 140c-16-20 16-34 0-56s14-30 4-44"/><path d="M205 136c-16-22 16-36 0-60s14-30 4-44"/><path d="M240 140c-16-20 16-34 0-56s14-30 4-44"/>
+            </g>
+            <ellipse cx="200" cy="338" rx="176" ry="40" fill="rgba(60,40,120,.18)"/>
+            <ellipse cx="200" cy="326" rx="172" ry="40" fill="url(#sauG)"/>
+            <ellipse cx="200" cy="322" rx="118" ry="22" fill="#e3daf8"/>
+            <path d="M300 212c52-6 66 30 54 56-12 26-44 36-78 28" fill="none" stroke="#f1e8da" stroke-width="22" stroke-linecap="round"/>
+            <path d="M300 212c52-6 66 30 54 56-12 26-44 36-78 28" fill="none" stroke="#fffaf1" stroke-width="12" stroke-linecap="round"/>
+            <path d="M88 180c0 92 40 140 112 140s112-48 112-140z" fill="url(#cupG)"/>
+            <g fill="#ec4a2c"><circle cx="128" cy="232" r="9"/><circle cx="170" cy="258" r="9"/><circle cx="214" cy="236" r="9"/><circle cx="258" cy="258" r="9"/><circle cx="150" cy="290" r="7"/><circle cx="236" cy="292" r="7"/><circle cx="196" cy="300" r="6"/><circle cx="280" cy="222" r="7"/><circle cx="112" cy="270" r="6"/></g>
+            <ellipse cx="200" cy="180" rx="112" ry="30" fill="#fffcf6"/>
+            <ellipse cx="200" cy="182" rx="98" ry="23" fill="url(#cofG)"/>
+            <path d="M200 196c-26-10-40-22-30-30 8-6 22-2 30 8 8-10 22-14 30-8 10 8-4 20-30 30z" fill="#f6e6d0"/>
+            <path d="M200 192c-14-6-22-13-17-17 5-3 12-1 17 5 5-6 12-8 17-5 5 4-3 11-17 17z" fill="#c99a6b"/>
+          </svg>
+          <div class="chip-float cf1" data-depth="-26"><i>✦</i><span>Rose Pistachio Latte<small>Coven's Creations · ₹275</small></span></div>
+          <div class="chip-float cf2" data-depth="34"><i>☾</i><span>Cold Brew Piccante<small>Slow Bar · ₹200</small></span></div>
+          <div class="chip-float cf3" data-depth="-18"><i>✧</i><span>Earl Grey Iced Matcha<small>Matcha · ₹275</small></span></div>
+          <span class="sparkle sp1">✦</span><span class="sparkle sp2">✦</span><span class="sparkle sp3">✦</span>
+        </div>
+      </div>
+      <div class="scroll-cue">Scroll</div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track">
+      <span>Coven's Creations</span><span>Slow bar pourovers</span><span>Matcha &amp; Hojicha</span><span>Cold brew spritz</span><span>Fresh bakes daily</span><span>A little library</span><span>Ask Natasha</span>
+      <span>Coven's Creations</span><span>Slow bar pourovers</span><span>Matcha &amp; Hojicha</span><span>Cold brew spritz</span><span>Fresh bakes daily</span><span>A little library</span><span>Ask Natasha</span>
+    </div></div>
+
+    <section>
+      <div class="container">
+        <span class="eyebrow reveal">Welcome to Coven</span>
+        <p class="statement">A little café where the classics are taken seriously and everything else is a chance to play. Banana bread in your latte, pandan in your matcha, jackfruit in your cold brew, a cookie on the side and a book in your hands. <em>Come curious, leave with a new favourite.</em></p>
+      </div>
+    </section>
+
+    <section class="hscroll bg-paper">
+      <div class="hscroll-sticky">
+        <div class="container hscroll-head">
+          <div><span class="eyebrow">House favourites</span><h2 class="title split">The <span class="script">signatures</span></h2></div>
+          <div><div class="progress"><i></i></div><p style="color:var(--ink-2);max-width:300px">Seventeen cards, one for each drink Coven stars on its own menu. Keep scrolling to turn them.</p></div>
+        </div>
+        <div class="htrack" id="signatures"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow reveal">The menu</span>
+          <h2 class="title split">Eight ways to <span class="script">Coven</span></h2>
+          <p class="sub reveal">Tap any section to jump straight to it on the full menu.</p>
+        </div>
+        <div class="bento" id="categories"></div>
+      </div>
+    </section>
+
+    <section class="library" id="library">
+      <div class="container grid-2">
+        <div class="lib-art reveal"><figure class="polaroid"><img src="images/library-2.jpg" alt="Coven's fantasy shelf" loading="lazy"><figcaption>the fantasy shelf ✦</figcaption></figure><figure class="polaroid p2"><img src="images/library-3.jpg" alt="More books at Coven" loading="lazy"><figcaption>pick one up ☾</figcaption></figure>
+        <div class="shelf-wrap" aria-label="Illustration of Coven's bookshelf">
+          <div class="shelf">
+            <div class="book" style="--c:#3b2a55;--h:190px;--w:36px"><span>Read</span></div>
+            <div class="book" style="--c:#6b2a1f;--h:165px;--w:30px"><span>Sip</span></div>
+            <div class="book" style="--c:#24361f;--h:200px;--w:40px"><span>Stay</span></div>
+            <div class="book" style="--c:#7a5a2e;--h:150px;--w:28px"><span>Dream</span></div>
+            <div class="book" style="--c:#1f2a3a;--h:182px;--w:34px"><span>Wander</span></div>
+            <div class="book lean" style="--c:#4a2236;--h:172px;--w:32px"><span>Linger</span></div>
+            <div class="candle-deco" aria-hidden="true"></div>
+          </div>
+          <div class="plank"></div>
+          <div class="shelf">
+            <div class="book" style="--c:#2c1f3f;--h:160px;--w:30px"><span>Once</span></div>
+            <div class="book" style="--c:#5a3a22;--h:196px;--w:42px"><span>Upon</span></div>
+            <div class="book" style="--c:#6b2a1f;--h:176px;--w:34px"><span>A</span></div>
+            <div class="book" style="--c:#203324;--h:186px;--w:36px"><span>Time</span></div>
+            <div class="deco" aria-hidden="true"><svg viewBox="0 0 200 200"><ellipse cx="96" cy="170" rx="78" ry="14" fill="rgba(0,0,0,.3)"/><path d="M150 85c30 0 32 48 0 50" fill="none" stroke="#f2e4cf" stroke-width="14" stroke-linecap="round"/><path d="M36 70h120v58c0 26-22 40-60 40s-60-14-60-40z" fill="#f2e4cf"/><ellipse cx="96" cy="70" rx="60" ry="14" fill="#f2e4cf"/><ellipse cx="96" cy="71" rx="50" ry="10" fill="#7a4b30"/><circle cx="66" cy="104" r="6" fill="#c5cad6"/><circle cx="96" cy="118" r="6" fill="#c5cad6"/><circle cx="126" cy="104" r="6" fill="#c5cad6"/></svg></div>
+          </div>
+          <div class="plank" style="margin-bottom:0"></div>
+        </div></div>
+        <div>
+          <span class="eyebrow reveal">The library</span>
+          <h2 class="title split">A little library, a lot of <span class="script">coffee</span></h2>
+          <p class="sub reveal">Coven is also a fully working library. Around 300 books, sorted by genre from fantasy to crime thrillers to adult fiction, and growing to 700–800 very soon. Read at your table, or borrow a book and take it home, just like at a library.</p>
+          <ul class="lib-points reveal">
+            <li><span class="ic">☾</span><div><b>300 books and counting</b>Growing to 700–800 books very soon.</div></li>
+            <li><span class="ic">✦</span><div><b>Borrow, don't swap</b>It runs like a real library, with borrowing and library rules.</div></li>
+            <li><span class="ic">✧</span><div><b>Donations welcome</b>Have a book you love? Coven happily accepts book donations.</div></li>
+          </ul>
+          <a href="contact.html#enquiry" class="btn btn-gold">Ask about the library <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-ink finder-wrap" id="finder">
+      <canvas class="stars" aria-hidden="true"></canvas><div class="blob b2" style="right:-100px;bottom:-120px"></div>
+      <div class="container finder">
+        <div>
+          <span class="eyebrow reveal">The coffee oracle</span>
+          <h2 class="title split">Not sure what to <span class="script">order?</span></h2>
+          <p class="sub reveal">Answer three questions and the cards will choose your drink from the menu.</p>
+          <div class="q reveal"><h4><b>i.</b>What are you in the mood for?</h4>
+            <div class="chips" data-q="family"><button class="chip on" data-v="coffee">Coffee</button><button class="chip" data-v="tea">Matcha / Hojicha</button><button class="chip" data-v="other">No coffee today</button></div></div>
+          <div class="q reveal"><h4><b>ii.</b>Hot or iced?</h4>
+            <div class="chips" data-q="temp"><button class="chip" data-v="hot">Hot</button><button class="chip on" data-v="iced">Iced</button></div></div>
+          <div class="q reveal"><h4><b>iii.</b>How do you like it?</h4>
+            <div class="chips" data-q="taste"><button class="chip" data-v="strong">Bold &amp; strong</button><button class="chip on" data-v="sweet">Sweet &amp; creamy</button><button class="chip" data-v="fruity">Fruity &amp; fresh</button></div></div>
+        </div>
+        <div class="result reveal tilt" id="result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow reveal">Inside Coven</span>
+          <h2 class="title split">Come for the coffee, stay for the <span class="script">corner</span></h2>
+        </div>
+        <div class="tabs center reveal" id="gallery-tabs">
+          <button class="active" data-cat="all">All</button><button data-cat="drinks">Drinks</button><button data-cat="bar">At the bar</button><button data-cat="bakes">Bakes</button><button data-cat="library">The library</button>
+        </div>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <section class="bg-lav" id="reviews-section">
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow reveal">Word on the street</span>
+          <h2 class="title split">What people <span class="script">say</span></h2>
+        </div>
+        <div class="grid-3" id="reviews"></div>
+        <div class="center reviews-cta reveal">
+          <p class="sub">See what guests are saying about Coven, or leave a review after your visit.</p>
+          <a data-link="maps" class="btn btn-ink">Read reviews on Google <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="founder" id="founder">
+      <div class="container grid-2">
+        <div class="founder-photo reveal tilt">
+          <div class="moon" aria-hidden="true"></div>
+          <div class="portrait"><img src="images/natasha.png" alt="Natasha Shukla, founder of Coven, at the espresso machine"></div>
+          <div class="nameplate"><span class="word">Natasha Shukla</span><small>Founder · Coven Coffee</small></div>
+        </div>
+        <div>
+          <span class="eyebrow reveal">Meet the founder</span>
+          <h2 class="title split">Hi, I'm <span class="script">Natasha</span></h2>
+          <p class="sub reveal">I've been a specialty coffee enthusiast and professional for four years, and I wanted Ahmedabad to have a beverage-first space. So on 16 July 2026, Coven opened its doors.</p>
+          <p class="big-quote reveal">“A coven is a gathering of witches. This one is a gathering of people who are almost paranormally obsessed with coffee.”</p>
+          <p class="sub reveal">That's why every menu at Coven ends with the same line: <b style="color:var(--ink)">not sure what to order? Ask Natasha.</b></p>
+          <a href="about.html" class="btn btn-gold">Read our story <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="visit reveal">
+          <div class="visit-l">
+            <span class="eyebrow" style="color:#bdb4cc">Visit us</span>
+            <h2 class="title">Pull up a <span class="script">chair.</span></h2>
+            <p class="sub">Coven is walk-in only, so there's no need to book. Just drop by, find a corner and stay a while. Weekends get busy, so come early.</p>
+            <p style="margin:-1.5rem 0 2rem;font-weight:600">📍 <span data-cafe="address"></span></p>
+            <div class="hero-actions"><a data-link="maps" class="btn btn-red">Get directions <span class="arr">→</span></a><a href="contact.html#enquiry" class="btn">Send an enquiry</a></div>
+          </div>
+          <div class="visit-r">
+            <h3>Opening hours</h3>
+            <p style="margin-bottom:1rem"><span class="pill open-status"></span></p>
+            <table class="hours hours-table"></table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <h2>Your next favourite drink is <span class="script">waiting</span>.</h2>
+        <div class="hero-actions"><a href="menu.html" class="btn btn-red">See the menu <span class="arr">→</span></a><a href="contact.html" class="btn">Plan your visit</a></div>
+      </div>
+      <div class="footer-grid">
+        <div><h4>Coven</h4><p>A beverage-first specialty coffee shop and library, founded by Natasha Shukla in July 2026, in <span data-cafe="area"></span>.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">Our Story</a></li><li><a href="menu.html">Menu</a></li><li><a href="contact.html">Visit &amp; Book</a></li></ul></div>
+        <div><h4>Visit</h4><ul><li><a data-link="maps">Get directions</a></li><li><a href="contact.html#enquiry">Send an enquiry</a></li><li><a href="index.html#library">The library</a></li></ul></div>
+        <div><h4>Say hi</h4><ul><li><a data-link="insta" data-insta-handle></a></li><li><a data-link="call" data-cafe="phone"></a></li><li><a data-link="email" data-cafe="email"></a></li></ul></div>
+      </div>
+      <div class="footer-big" aria-hidden="true">Coven</div>
+      <div class="copyright"><span>© <span id="year"></span> Coven, Ahmedabad</span><span>Website made as a student project, with the owner's permission.</span></div>
+    </div>
+  </footer>
+  <nav class="action-bar" aria-label="Quick actions"><a data-link="call">Call</a><a data-link="maps">Directions</a><a href="menu.html">Menu</a></nav>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
